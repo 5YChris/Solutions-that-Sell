@@ -18,6 +18,86 @@
       "items": []
     },
     {
+      "id": "stormtech-extra-15-2026",
+      "supplier": "Stormtech",
+      "title": "Extra 15% Off Jackets & Bags",
+      "headline": "15% off",
+      "ends": "2026-12-31",
+      "summary": "Take an extra 15% off eight Stormtech jackets, layers and bags through December 31, 2026.",
+      "terms": [
+        "Discount applies only to the color shown on each flyer.",
+        "Prices shown are special MSRP (A).",
+        "Offer valid until December 31, 2026."
+      ],
+      "flyer": "flyers/stormtech-extra-15-2026.pdf",
+      "items": [
+        {
+          "name": "Basecamp Quilted Jacket",
+          "styles": "Men's PFJ-4 · Women's PFJ-4W",
+          "desc": "Packable quilted puffer with Thermal Shell insulation, a DWR windproof shell and zippered hand-warmer pockets.",
+          "msrp": "130.00",
+          "price": "110.50",
+          "img": "img/specials/st-basecamp-pfj4.jpg"
+        },
+        {
+          "name": "Pacifica Thermal Jacket",
+          "styles": "Men's KXT-4 · Women's KXT-4W",
+          "desc": "Insulated, water-repellent jacket with articulated shoulders and elbows and hidden zippered pockets.",
+          "msrp": "100.00",
+          "price": "85.00",
+          "img": "img/specials/st-pacifica-kxt4.jpg"
+        },
+        {
+          "name": "Base Thermal 1/4-Zip Pullover",
+          "styles": "Men's HTZ-1 · Women's HTZ-1W",
+          "desc": "Moisture-wicking, snag-resistant quarter-zip with contour side panels for cool-weather layering.",
+          "msrp": "80.00",
+          "price": "68.00",
+          "img": "img/specials/st-base-thermal-htz1.jpg"
+        },
+        {
+          "name": "Yaletown Commuter Backpack 22",
+          "styles": "BPX-4",
+          "desc": "Three-compartment commuter pack with an internal office organizer and padded air-mesh back. Fits up to a 17\" laptop.",
+          "msrp": "140.00",
+          "price": "119.00",
+          "img": "img/specials/st-yaletown-bpx4.jpg"
+        },
+        {
+          "name": "Almeria Computer Backpack 12",
+          "styles": "BPX-7",
+          "desc": "Laptop backpack with dual carry handles, internal organization and a rolling-luggage sleeve. Fits up to a 17\" laptop.",
+          "msrp": "120.00",
+          "price": "102.00",
+          "img": "img/specials/st-almeria-bpx7.jpg"
+        },
+        {
+          "name": "Oasis Backpack 22",
+          "styles": "SPT-1",
+          "desc": "Flap-top backpack with snap-and-strap access, a laptop sleeve (up to 17\") and embroidery access on the lid.",
+          "msrp": "110.00",
+          "price": "93.50",
+          "img": "img/specials/st-oasis-spt1.jpg"
+        },
+        {
+          "name": "Saturna 24 Cooler Bag Backpack",
+          "styles": "CFR-1",
+          "desc": "Leak-proof insulated roll-top cooler backpack that holds 24 cans, with a padded back panel.",
+          "msrp": "170.00",
+          "price": "144.50",
+          "img": "img/specials/st-saturna-cfr1.jpg"
+        },
+        {
+          "name": "Stavanger Quilted Duffel Bag 36",
+          "styles": "QBX-1",
+          "desc": "Quilted duffel with a waterproof base, side compression straps and a removable shoulder strap.",
+          "msrp": "80.00",
+          "price": "68.00",
+          "img": "img/specials/st-stavanger-qbx1.jpg"
+        }
+      ]
+    },
+    {
       "id": "pei-callaway-closeout-2026",
       "supplier": "PEI Corporate Apparel",
       "title": "Callaway Apparel Closeout",
