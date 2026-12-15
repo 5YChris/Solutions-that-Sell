@@ -1,110 +1,110 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-15",
   "contactEmail": "chris@5ymarketing.com",
   "products": [
     {
       "supplier": "Innovation Line",
-      "item": "5166",
-      "name": "\"AmpStation\" 3-in-1 Wireless Charging Station",
-      "desc": "Charges a phone, earbuds and watch from one compact stand, a high-value desk gift for clients and staff this holiday season.",
-      "img": "https://www.innovation-line.com/Product-Images/Group/500/5166.jpg",
-      "url": "http://www.innovation-line.com/ampstation-3-in-1-15w-wireless-charging-station-5166.html"
+      "item": "9219",
+      "name": "\"Tactile\" Notebook with Pen Loop",
+      "desc": "A 5\" x 7\" notebook with a pen loop, bookmark and elastic closure, an easy handout for January kickoffs and planning meetings.",
+      "img": "https://www.innovation-line.com/Product-Images/Group/500/9219.jpg",
+      "url": "http://www.innovation-line.com/tactile-eco-inspired-soft-cover-notepad-jotter-9219.html"
     },
     {
       "supplier": "Twintech",
-      "item": "25013",
-      "name": "3-in-1 Mag-N-Kick Power Bank with Fast Watch Charger",
-      "desc": "A magnetic power bank with a kickstand and built-in watch charger, a premium tech gift for executives on the go.",
-      "img": "https://www.twintechpromo.com/10678-home_default/3-in-1-mag-n-kick-power-bank-with-fast-watch-charger.jpg",
-      "url": "https://www.twintechpromo.com/1253-3-in-1-mag-n-kick-power-bank-with-fast-watch-charger.html"
+      "item": "25021",
+      "name": "3-in-1 Magnetic Wireless Charger",
+      "desc": "A foldable charger that powers a phone, earbuds and watch together, a polished thank-you gift for clients who travel.",
+      "img": "https://www.twintechpromo.com/11006-home_default/3-n-1-magnetic-wireless-charging.jpg",
+      "url": "https://www.twintechpromo.com/1263-3-n-1-magnetic-wireless-charging.html"
     },
     {
       "supplier": "Rupt",
       "item": "",
-      "name": "Wanderluxe Bundle",
-      "desc": "A backpack loaded with headphones, charging gear and a bottle, a ready-to-ship travel gift for VIP clients and top performers.",
-      "img": "https://rupt.com/cdn/shop/files/WaytoWander1.webp?v=1766519336&width=800",
-      "url": "https://rupt.com/collections/kits-1/products/wanderluxe-bundle"
+      "name": "Pack & Relax Bundle",
+      "desc": "A blanket, hoodie and layflat journal packed in a backpack, a warm winter gift for top clients and employee milestones.",
+      "img": "https://rupt.com/cdn/shop/files/spot-03.webp?v=1766419186&width=800",
+      "url": "https://rupt.com/collections/kits-1/products/pack-relax-bundle"
     },
     {
       "supplier": "Innovation Line",
-      "item": "5169",
-      "name": "\"Prismix\" Light-Up Bluetooth Speaker",
-      "desc": "A color-changing wireless speaker that brings some fun to holiday parties and makes an easy gift people actually use.",
-      "img": "https://www.innovation-line.com/Product-Images/Group/500/5169.jpg",
-      "url": "http://www.innovation-line.com/prismix-wireless-bluetooth-speaker-5169.html"
+      "item": "5173",
+      "name": "\"Trio\" All-in-One Braided Charging Cable",
+      "desc": "One braided cable that covers a mix of devices, a travel-bag staple that suits winter conferences and new-hire kits.",
+      "img": "https://www.innovation-line.com/Product-Images/Group/500/5173.jpg",
+      "url": "http://www.innovation-line.com/trio-all-in-one-premium-braided-charging-cable-5173.html"
     },
     {
       "supplier": "Twintech",
-      "item": "26022",
-      "name": "Rechargeable AA/AAA Battery Combo Pack",
-      "desc": "USB-C rechargeable batteries that power holiday toys and remotes without the waste, a smart green gift with lasting use.",
-      "img": "https://www.twintechpromo.com/12110-home_default/rechargeable-aa-aaa-battery-with-type-c-port-combo-pack.jpg",
-      "url": "https://www.twintechpromo.com/1292-rechargeable-aa-aaa-battery-with-type-c-port-combo-pack.html"
+      "item": "26016",
+      "name": "Loglow Speaker",
+      "desc": "A pocket-size wireless speaker with a soft glow for a desk or nightstand, a cozy winter gift with a full-color logo area.",
+      "img": "https://www.twintechpromo.com/12525-home_default/loglow-speaker.jpg",
+      "url": "https://www.twintechpromo.com/1317-loglow-speaker.html"
     },
     {
       "supplier": "Rupt",
       "item": "",
-      "name": "Acuara",
-      "desc": "A recycled stainless steel water bottle with a retail-brand look, an eco-minded drinkware pick for wellness and sustainability programs.",
-      "img": "https://rupt.com/cdn/shop/files/ACUARABLACKOK.webp?v=1765301430&width=800",
-      "url": "https://rupt.com/collections/all/products/acuara"
+      "name": "5 Panel Trucker Hat",
+      "desc": "A structured flat-bill snapback with a breathable mesh back and room for embroidery, a retail-style cap for crews and brand merch.",
+      "img": "https://rupt.com/cdn/shop/files/Stitch_trucker_hat.webp?v=1773939500&width=800",
+      "url": "https://rupt.com/collections/all/products/5-panel-trucker-hat"
     },
     {
       "supplier": "Innovation Line",
-      "item": "FA185",
-      "name": "\"Marseille\" 33-Piece Travel First Aid Kit",
-      "desc": "A first aid kit in a zippered travel case that rides along on winter trips, a practical pick for safety, healthcare and insurance programs.",
-      "img": "https://www.innovation-line.com/Product-Images/Group/500/FA185.jpg",
-      "url": "http://www.innovation-line.com/33piece-first-aid-kit-in-travel-marseille-fa185.html"
+      "item": "966HT",
+      "name": "\"Cypress\" Full-Color Sublimation Tote",
+      "desc": "A roomy tote printed in the USA in full color, ready for bold artwork at early-year trade shows and retail events.",
+      "img": "https://www.innovation-line.com/Product-Images/Group/500/966HT.jpg",
+      "url": "http://www.innovation-line.com/full-color-100gsm-sublimation-tote-966ht.html"
     },
     {
       "supplier": "Twintech",
-      "item": "26009",
-      "name": "NovaDock Speaker",
-      "desc": "A desk-friendly wireless speaker that doubles as a gift-worthy centerpiece for employee recognition.",
-      "img": "https://www.twintechpromo.com/12721-home_default/novadock-speaker.jpg",
-      "url": "https://www.twintechpromo.com/1282-3883-novadock-speaker.html#/1-color-black"
+      "item": "26064",
+      "name": "Rig Vintage Mini Tool Caddy",
+      "desc": "A miniature tool caddy with old-school workshop character, a memorable desk piece for contractors, hardware and automotive clients.",
+      "img": "https://www.twintechpromo.com/13174-home_default/rig-vintage-mini-tool-caddy.jpg",
+      "url": "https://www.twintechpromo.com/1345-3912-rig-vintage-mini-tool-caddy.html#/1-color-black"
     },
     {
       "supplier": "Rupt",
       "item": "",
-      "name": "Weekender Bundle",
-      "desc": "A five-piece backpack kit built for weekend getaways, an impressive year-end gift that ships ready to go.",
-      "img": "https://rupt.com/cdn/shop/files/Loom_Creative_1.2.jpg?v=1780689583&width=800",
-      "url": "https://rupt.com/collections/kits-1/products/weekender-bundle"
+      "name": "Rockin' to the Moon Bundle",
+      "desc": "A backpack and gear bag paired with charging, tracking and portable sound, a high-impact reward for sales teams and incentive trips.",
+      "img": "https://rupt.com/cdn/shop/files/Summit1.1.webp?v=1766440624&width=800",
+      "url": "https://rupt.com/collections/kits-1/products/rockin-to-the-moon-bundle"
     },
     {
       "supplier": "Innovation Line",
-      "item": "7158",
-      "name": "\"Quantum II\" Push, Pop & Spin Executive Toy",
-      "desc": "A fidget-friendly desk toy that relieves year-end stress and keeps the logo in hand during every long meeting.",
-      "img": "https://www.innovation-line.com/Product-Images/Group/500/7158.jpg",
-      "url": "http://www.innovation-line.com/quantum-ii-push-pop-spin-stress-reliever-executive-toy-7158.html"
+      "item": "7147HT",
+      "name": "\"RoverReady\" Pet Bandana",
+      "desc": "A bandana that puts the logo on the family dog, a fun fit for vets, shelters, pet stores and community events.",
+      "img": "https://www.innovation-line.com/Product-Images/Group/500/7147HT.jpg",
+      "url": "http://www.innovation-line.com/roverready-pet-bandana-7147ht.html"
     },
     {
       "supplier": "Twintech",
-      "item": "27013",
-      "name": "Fanttik E1 Ultra Screwdriver",
-      "desc": "A name-brand precision electric screwdriver that DIYers and tech teams will reach for all year, ideal for trades and dealership gifts.",
-      "img": "https://www.twintechpromo.com/13794-home_default/fanttik-e1-ultra-screwdriver.jpg",
-      "url": "https://www.twintechpromo.com/1373-fanttik-e1-ultra-screwdriver.html"
+      "item": "25010",
+      "name": "Large Tech Pouch",
+      "desc": "A zippered pouch with a carrying handle that keeps cords and chargers together, useful alone or as the packaging for a tech kit.",
+      "img": "https://www.twintechpromo.com/10586-home_default/tech-pouch-large.jpg",
+      "url": "https://www.twintechpromo.com/1247-tech-pouch-large.html"
     },
     {
       "supplier": "Innovation Line",
-      "item": "5091HT",
-      "name": "\"Balboa\" 10\" Full-Color Microfiber Cloth",
-      "desc": "A full-color cleaning cloth for glasses and screens, an inexpensive stocking stuffer with an edge-to-edge branding area.",
-      "img": "https://www.innovation-line.com/Product-Images/Group/500/5091HT.jpg",
-      "url": "http://www.innovation-line.com/balboa-10-x-10-full-color-recycled-microfiber-5091ht.html"
+      "item": "7163",
+      "name": "\"Prop-Pop\" Push Pop Phone Stand",
+      "desc": "Part phone stand, part fidget toy, so it earns a spot on the desk and keeps the logo in view through every call.",
+      "img": "https://www.innovation-line.com/Product-Images/Group/500/7163.jpg",
+      "url": "http://www.innovation-line.com/prop-pop-push-pop-phone-stand-7163.html"
     },
     {
       "supplier": "Twintech",
-      "item": "26002",
-      "name": "2000 mAh Keychain Power Bank with Built-In Cables",
-      "desc": "A keychain-size backup charger with its own cables, an affordable stocking stuffer that stays on every key ring.",
-      "img": "https://www.twintechpromo.com/12303-home_default/2000-mah-keychain-power-bank-with-built-in-cables.jpg",
-      "url": "https://www.twintechpromo.com/1285-3889-2000-mah-keychain-power-bank-with-built-in-cables.html#/23-color-white"
+      "item": "26056",
+      "name": "Rechargeable Mirror",
+      "desc": "A mirror that recharges instead of burning through batteries, a natural pick for salons, spas and beauty brands.",
+      "img": "https://www.twintechpromo.com/12869-home_default/rechargeable-mirror.jpg",
+      "url": "https://www.twintechpromo.com/1341-rechargeable-mirror.html"
     }
   ],
   "partners": [
