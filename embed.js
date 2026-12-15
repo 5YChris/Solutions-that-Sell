@@ -160,8 +160,8 @@
 .sts .home-links a{text-decoration:none;font-size:13px;letter-spacing:.16em;text-transform:uppercase;padding:15px 26px 13px;border:1px solid var(--ink)}\
 .sts .home-links a.primary{background:var(--ink);color:#fff}\
 .sts .p-strip{border-top:1px solid var(--line);margin-top:44px;padding:40px 0 52px}\
-.sts .p-row{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;margin-top:20px}\
-@media (max-width:980px){.sts .p-row{grid-template-columns:repeat(4,1fr)}}\
+.sts .p-row{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:20px}\
+@media (max-width:980px){.sts .p-row{grid-template-columns:repeat(3,1fr)}}\
 @media (max-width:560px){.sts .p-row{grid-template-columns:repeat(2,1fr)}}\
 .sts .p-row a{border:1px solid var(--line);padding:16px 10px 14px;text-align:center;text-decoration:none;display:flex;flex-direction:column;justify-content:center;gap:6px}\
 .sts .p-row a:hover{border-color:var(--ink)}\
@@ -169,7 +169,9 @@
 .sts .p-row b{font-size:15px;letter-spacing:.06em}\
 .sts .p-row span{font-size:12px;color:var(--muted);line-height:1.3}\
 .sts .partners{background:var(--blue-soft);padding:52px 0 60px}\
-.sts .partner-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px;margin-top:30px}\
+.sts .partner-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px}\
+@media (max-width:860px){.sts .partner-grid{grid-template-columns:repeat(2,1fr)}}\
+@media (max-width:560px){.sts .partner-grid{grid-template-columns:1fr}}\
 .sts .partner{background:#fff;padding:22px;border-top:4px solid var(--blue);display:flex;flex-direction:column}\
 .sts .partner h4{font-family:inherit;margin:0;font-size:17px;letter-spacing:.1em;text-transform:uppercase}\
 .sts .partner .known{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:6px}\
@@ -270,7 +272,7 @@
     if (key === 'uma') return umaAsProducts(ctx.uma);
     var list = data.products.filter(function (p) { return p.supplier === key; });
     if (list.length) return list;
-    // no product picks (e.g. Stormtech): use this week's videos from that partner
+    // no product picks: use this week's videos from that partner
     var v = ctx.videos, g = v && v.suppliers.filter(function (s) { return s.name === key; })[0];
     if (!g) return [];
     var pool = g.videos.filter(function (x) { return !x.skip; });
@@ -284,7 +286,8 @@
     var allUrl = box.getAttribute('data-all') || 'https://www.5ymarketing.com/solutions-that-sell';
     var vidUrl = box.getAttribute('data-videos') || 'https://www.5ymarketing.com/partner-videos';
     var week = weekIndex('2026-11-17');
-    var spot = partners.length ? partners[Math.max(0, week - 1) % partners.length] : null;
+    // offset keeps the spotlight in step with the six-partner list (week of Dec 15, 2026 = Twintech)
+    var spot = partners.length ? partners[Math.max(0, week - 2) % partners.length] : null;
     var spotItems = spot ? partnerItems(ctx, spot.name).slice(0, 4) : [];
     // one pick from each of the other partners
     var picks = [];
@@ -293,6 +296,14 @@
       var list = partnerItems(ctx, s.name).filter(function (p) { return !p.video; });
       if (list.length) picks.push(list[week % list.length]);
     });
+    // top up to six cards so the rows come out even, with a second pick from a different partner each week
+    var others = partners.filter(function (s) { return s !== spot; });
+    for (var k = 0; k < others.length && picks.length < 6; k++) {
+      var extra = partnerItems(ctx, others[(week + k) % others.length].name).filter(function (p) {
+        return !p.video && !picks.some(function (q) { return q.name === p.name && q.supplier === p.supplier; });
+      });
+      if (extra.length) picks.push(extra[week % extra.length]);
+    }
     picks = picks.slice(0, 6);
     function linkFor(p) { return p.video ? vidUrl : p.url; }
     var spotHtml = !spot ? '' :
@@ -461,13 +472,10 @@
   }
   function vidItem(g, x) {
     var t = x.thumb ? (/^https?:/.test(x.thumb) ? x.thumb : BASE + x.thumb) : '';
-    if (!t && x.provider === 'cloudinary') t = CLD + 'so_2,w_480,h_270,c_fill/v' + x.v + '/' + x.id + '.jpg';
-    return { supplier: g.name, id: x.id, provider: x.provider || 'youtube', v: x.v, vertical: !!x.vertical, item: x.item, name: x.title, group: x.group || '', thumb: t, note: g.note || '' };
+    return { supplier: g.name, id: x.id, provider: x.provider || 'youtube', item: x.item, name: x.title, group: x.group || '', thumb: t, note: g.note || '' };
   }
-  var CLD = 'https://res.cloudinary.com/hkee5j7du/video/upload/';
   function ytThumb(id) { return 'https://i.ytimg.com/vi/' + id + '/hqdefault.jpg'; }
   function posterOf(p) {
-    if (p.provider === 'cloudinary') return CLD + 'so_2,w_1280/v' + p.v + '/' + p.id + '.jpg';
     return p.provider === 'vimeo' ? p.thumb : ytThumb(p.id);
   }
   function playerSrc(p) {
@@ -506,9 +514,7 @@
       box.querySelector('.vid-cap .note').textContent = p.note;
       box.querySelector('.vid-cap a.primary').href = mailto(data, { name: p.name, item: p.item, supplier: p.supplier });
       grid.querySelectorAll('.vcard').forEach(function (c, k) { c.classList.toggle('on', k === idx); });
-      if (autoplay && p.provider === 'cloudinary') {
-        frame.innerHTML = '<video controls autoplay playsinline poster="' + esc(posterOf(p)) + '" src="' + esc(CLD + 'vc_h264,q_auto,w_' + (p.vertical ? 720 : 1280) + '/v' + p.v + '/' + p.id + '.mp4') + '"></video>';
-      } else if (autoplay) {
+      if (autoplay) {
         frame.innerHTML = '<iframe src="' + esc(playerSrc(p)) + '" title="' + esc(p.name) +
           '" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
       } else {
@@ -517,7 +523,7 @@
       }
     }
     function thumbImg(p) {
-      return p.thumb ? '<img class="fit" loading="lazy" alt="" src="' + esc(p.thumb) + '"' + (p.provider === 'vimeo' ? '' : (p.provider === 'cloudinary' ? '' : ' onerror="this.src=\'' + ytThumb(p.id) + '\';this.className=\'\'"')) + '>' : '<img loading="lazy" alt="" src="' + esc(ytThumb(p.id)) + '">';
+      return p.thumb ? '<img class="fit" loading="lazy" alt="" src="' + esc(p.thumb) + '"' + (p.provider === 'vimeo' ? '' : ' onerror="this.src=\'' + ytThumb(p.id) + '\';this.className=\'\'"') + '>' : '<img loading="lazy" alt="" src="' + esc(ytThumb(p.id)) + '">';
     }
     grid.innerHTML = picks.map(function (p, k) {
       var img = thumbImg(p);
