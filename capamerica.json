@@ -7,7 +7,7 @@
     "new": {
       "from": "2027-01-01",
       "until": "2027-02-28",
-      "slots": 1,
+      "slots": 2,
       "tag": "New for 2027"
     },
     "caps": {
@@ -33,6 +33,16 @@
       "url": "https://www.capamerica.com/View-Catalogs"
     },
     {
+      "item": "iK90",
+      "name": "Rally Knit",
+      "desc": "Cuffed acrylic knit with a removable pom, so one beanie gives two looks, in 12 school-ready two-tone colors.",
+      "deco": "flat embroidery on the cuff",
+      "kind": "knit",
+      "group": "new",
+      "img": "img/capa/capa-iK90.jpg",
+      "url": "https://www.capamerica.com/View-Catalogs"
+    },
+    {
       "item": "i130",
       "name": "Value Plus Relaxed Dad Cap",
       "desc": "Low-profile unstructured polyester dad cap with a pre-curved visor and snapback, from the new budget-friendly Value Plus line.",
@@ -40,36 +50,6 @@
       "kind": "cap",
       "group": "new",
       "img": "img/capa/capa-i130.jpg",
-      "url": "https://www.capamerica.com/View-Catalogs"
-    },
-    {
-      "item": "i140",
-      "name": "Value Plus Visor",
-      "desc": "Polyester visor with a pre-curved bill and hook-and-loop strap, an easy value pick for golf outings, races and summer events.",
-      "deco": "flat embroidery",
-      "kind": "cap",
-      "group": "new",
-      "img": "img/capa/capa-i140.jpg",
-      "url": "https://www.capamerica.com/View-Catalogs"
-    },
-    {
-      "item": "i150",
-      "name": "Value Plus 5 Panel Trucker",
-      "desc": "Mid-profile five-panel structured trucker with a mesh back and snapback, with a seamless front panel that gives big logos room.",
-      "deco": "a woven patch",
-      "kind": "cap",
-      "group": "new",
-      "img": "img/capa/capa-i150.jpg",
-      "url": "https://www.capamerica.com/View-Catalogs"
-    },
-    {
-      "item": "i160",
-      "name": "Value Plus Trucker",
-      "desc": "Six-panel structured trucker with a mesh back and snapback, in youth XS and adult sizes for matching team and family programs.",
-      "deco": "a sublimated patch",
-      "kind": "cap",
-      "group": "new",
-      "img": "img/capa/capa-i160.jpg",
       "url": "https://www.capamerica.com/View-Catalogs"
     },
     {
@@ -83,6 +63,36 @@
       "url": "https://www.capamerica.com/View-Catalogs"
     },
     {
+      "item": "i140",
+      "name": "Value Plus Visor",
+      "desc": "Polyester visor with a pre-curved bill and hook-and-loop strap, an easy value pick for golf outings, races and summer events.",
+      "deco": "flat embroidery",
+      "kind": "cap",
+      "group": "new",
+      "img": "img/capa/capa-i140.jpg",
+      "url": "https://www.capamerica.com/View-Catalogs"
+    },
+    {
+      "item": "iK92",
+      "name": "Field Knit",
+      "desc": "Cuffed acrylic knit with a knit-in camo crown, accent stripes and a solid cuff, made for outdoor and hunting brands.",
+      "deco": "a sewn-on molded rubber patch",
+      "kind": "knit",
+      "group": "new",
+      "img": "img/capa/capa-iK92.jpg",
+      "url": "https://www.capamerica.com/View-Catalogs"
+    },
+    {
+      "item": "i150",
+      "name": "Value Plus 5 Panel Trucker",
+      "desc": "Mid-profile five-panel structured trucker with a mesh back and snapback, with a seamless front panel that gives big logos room.",
+      "deco": "a woven patch",
+      "kind": "cap",
+      "group": "new",
+      "img": "img/capa/capa-i150.jpg",
+      "url": "https://www.capamerica.com/View-Catalogs"
+    },
+    {
       "item": "i1090",
       "name": "Vintage Dad Cap",
       "desc": "Washed, pigment-dyed cotton dad cap with a flexible memory visor and antique brass buckle for a broken-in retail look.",
@@ -90,6 +100,16 @@
       "kind": "cap",
       "group": "new",
       "img": "img/capa/capa-i1090.jpg",
+      "url": "https://www.capamerica.com/View-Catalogs"
+    },
+    {
+      "item": "i160",
+      "name": "Value Plus Trucker",
+      "desc": "Six-panel structured trucker with a mesh back and snapback, in youth XS and adult sizes for matching team and family programs.",
+      "deco": "a sublimated patch",
+      "kind": "cap",
+      "group": "new",
+      "img": "img/capa/capa-i160.jpg",
       "url": "https://www.capamerica.com/View-Catalogs"
     },
     {
@@ -103,16 +123,6 @@
       "url": "https://www.capamerica.com/View-Catalogs"
     },
     {
-      "item": "i8545",
-      "name": "Flexfit 110® Lightweight Perforated Cap",
-      "desc": "Lightweight five-panel Flexfit 110® cap with perforated sides and back, UV guard and moisture wicking.",
-      "deco": "chain-stitch embroidery",
-      "kind": "cap",
-      "group": "new",
-      "img": "img/capa/capa-i8545.jpg",
-      "url": "https://www.capamerica.com/View-Catalogs"
-    },
-    {
       "item": "i6006",
       "name": "YP Classics® 5 Panel Trucker",
       "desc": "High-profile five-panel trucker with a classic flat visor and snapback, the retail streetwear shape in YP Classics® quality.",
@@ -123,6 +133,16 @@
       "url": "https://www.capamerica.com/View-Catalogs"
     },
     {
+      "item": "i8545",
+      "name": "Flexfit 110® Lightweight Perforated Cap",
+      "desc": "Lightweight five-panel Flexfit 110® cap with perforated sides and back, UV guard and moisture wicking.",
+      "deco": "chain-stitch embroidery",
+      "kind": "cap",
+      "group": "new",
+      "img": "img/capa/capa-i8545.jpg",
+      "url": "https://www.capamerica.com/View-Catalogs"
+    },
+    {
       "item": "i6606",
       "name": "YP Classics® Retro Trucker",
       "desc": "Mid-profile six-panel retro trucker with a pre-curved visor and mesh back, in earthy colorways like moss green/khaki and coyote brown.",
@@ -130,26 +150,6 @@
       "kind": "cap",
       "group": "new",
       "img": "img/capa/capa-i6606.jpg",
-      "url": "https://www.capamerica.com/View-Catalogs"
-    },
-    {
-      "item": "iK90",
-      "name": "Rally Knit",
-      "desc": "Cuffed acrylic knit with a removable pom, so one beanie gives two looks, in 12 school-ready two-tone colors.",
-      "deco": "flat embroidery on the cuff",
-      "kind": "knit",
-      "group": "new",
-      "img": "img/capa/capa-iK90.jpg",
-      "url": "https://www.capamerica.com/View-Catalogs"
-    },
-    {
-      "item": "iK92",
-      "name": "Field Knit",
-      "desc": "Cuffed acrylic knit with a knit-in camo crown, accent stripes and a solid cuff, made for outdoor and hunting brands.",
-      "deco": "a sewn-on molded rubber patch",
-      "kind": "knit",
-      "group": "new",
-      "img": "img/capa/capa-iK92.jpg",
       "url": "https://www.capamerica.com/View-Catalogs"
     },
     {

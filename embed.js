@@ -449,7 +449,7 @@
     var picks = capaPicks(capa);
     if (!picks.length) return '';
     return '<section class="uma"><div class="wrap"><div class="center"><p class="eyebrow">Headwear</p><h2>Cap America Picks</h2>' +
-      '<p class="lede">' + (capaHasNew(capa) ? 'Four caps from Cap America each week, led by a new 2027 style and a decoration idea to pair with it.' : 'Four caps from Cap America each week, including knits for the cold months.') + '</p>' +
+      '<p class="lede">' + (capaHasNew(capa) ? 'Four caps from Cap America each week, led by new 2027 styles and a decoration idea to pair with each.' : 'Four caps from Cap America each week, including knits for the cold months.') + '</p>' +
       '<a class="capa-logo" href="' + esc(capa.salesFlyers) + '" target="_blank" rel="noopener" title="Cap America sales flyers"><img src="' + esc(BASE + capa.logo) + '" alt="Cap America"></a><br>' +
       '<a class="capa-flyers" href="' + esc(capa.salesFlyers) + '" target="_blank" rel="noopener">See Cap America sales flyers &rarr;</a></div>' +
       '<div class="capa-grid">' + picks.map(function (p) { return productCard(data, p); }).join('') + '</div></div></section>';
