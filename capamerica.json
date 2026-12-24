@@ -4,6 +4,12 @@
   "salesFlyers": "https://www.capamerica.com/sales-flyer",
   "logo": "img/capa/capamerica-logo.png",
   "groups": {
+    "new": {
+      "from": "2027-01-01",
+      "until": "2027-02-28",
+      "slots": 1,
+      "tag": "New for 2027"
+    },
     "caps": {
       "until": null
     },

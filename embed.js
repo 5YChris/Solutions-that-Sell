@@ -219,16 +219,26 @@
   }
   function stillActive(until) { return !until || Date.now() < new Date(until + 'T23:59:59-06:00').getTime(); }
 
-  // Cap America: 4 per week; knits keep 2 slots through their end date, holiday styles join the pool through theirs
+  // Cap America: 4 per week. New styles hold their slot(s) first, between their start and end dates;
+  // knits keep 2 slots through their end date; holiday styles join the pool through theirs.
+  function started(from) { return !from || Date.now() >= new Date(from + 'T00:00:00-06:00').getTime(); }
   function capaPicks(capa) {
     if (!capa) return [];
     var week = weekIndex(capa.startWeek), g = capa.groups, out = [];
+    var ng = g['new'] || {};
+    var fresh = capa.items.filter(function (c) { return c.group === 'new'; });
+    var newSlots = (started(ng.from) && stillActive(ng.until)) ? Math.min(ng.slots || 1, fresh.length) : 0;
     var knits = capa.items.filter(function (c) { return c.group === 'knits'; });
-    var knitSlots = stillActive(g.knits.until) ? Math.min(g.knits.slots || 2, knits.length) : 0;
+    var knitSlots = stillActive(g.knits.until) ? Math.min(g.knits.slots || 2, knits.length, capa.perWeek - newSlots) : 0;
     var pool = capa.items.filter(function (c) { return c.group === 'caps' || (c.group === 'holiday' && stillActive(g.holiday.until)); });
-    out = out.concat(rotate(knits, knitSlots, week), rotate(pool, capa.perWeek - knitSlots, week));
-    return out.map(function (c) { return { supplier: 'Cap America', name: c.name, item: c.item, desc: c.desc, img: BASE + c.img, url: c.url, tag: c.group === 'knits' ? 'Knit' : (c.group === 'holiday' ? 'Holiday' : '') }; });
+    out = out.concat(rotate(fresh, newSlots, week), rotate(knits, knitSlots, week), rotate(pool, capa.perWeek - newSlots - knitSlots, week));
+    return out.map(function (c) {
+      var tag = c.group === 'new' ? (ng.tag || 'New') : c.group === 'knits' ? 'Knit' : (c.group === 'holiday' ? 'Holiday' : '');
+      var desc = c.desc + (c.group === 'new' && c.deco ? ' Try it with ' + c.deco + '.' : '');
+      return { supplier: 'Cap America', name: c.name, item: c.item, desc: desc, img: BASE + c.img, url: c.url, tag: tag };
+    });
   }
+  function capaHasNew(capa) { return capaPicks(capa).some(function (p) { return p.tag && p.tag === ((capa.groups['new'] || {}).tag || 'New'); }); }
 
   // PEI: alternate brands so each week's fill-ins mix Callaway, Original Penguin and PGA TOUR
   function peiPicks(pei, n) {
@@ -435,7 +445,7 @@
     var picks = capaPicks(capa);
     if (!picks.length) return '';
     return '<section class="uma"><div class="wrap"><div class="center"><p class="eyebrow">Headwear</p><h2>Cap America Picks</h2>' +
-      '<p class="lede">Four caps from Cap America each week, including knits for the cold months.</p>' +
+      '<p class="lede">' + (capaHasNew(capa) ? 'Four caps from Cap America each week, led by a new 2027 style and a decoration idea to pair with it.' : 'Four caps from Cap America each week, including knits for the cold months.') + '</p>' +
       '<a class="capa-logo" href="' + esc(capa.salesFlyers) + '" target="_blank" rel="noopener" title="Cap America sales flyers"><img src="' + esc(BASE + capa.logo) + '" alt="Cap America"></a><br>' +
       '<a class="capa-flyers" href="' + esc(capa.salesFlyers) + '" target="_blank" rel="noopener">See Cap America sales flyers &rarr;</a></div>' +
       '<div class="capa-grid">' + picks.map(function (p) { return productCard(data, p); }).join('') + '</div></div></section>';
