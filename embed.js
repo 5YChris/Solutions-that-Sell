@@ -227,10 +227,14 @@
     var week = weekIndex(capa.startWeek), g = capa.groups, out = [];
     var ng = g['new'] || {};
     var fresh = capa.items.filter(function (c) { return c.group === 'new'; });
-    var newSlots = (started(ng.from) && stillActive(ng.until)) ? Math.min(ng.slots || 1, fresh.length) : 0;
-    var knits = capa.items.filter(function (c) { return c.group === 'knits'; });
+    var inWindow = started(ng.from) && stillActive(ng.until);
+    var newSlots = inWindow ? Math.min(ng.slots || 1, fresh.length) : 0;
+    // Once the new-style window has passed, new styles join the regular rotation (knits with knits, caps with caps)
+    var later = (!inWindow && started(ng.from)) ? fresh : [];
+    var knits = capa.items.filter(function (c) { return c.group === 'knits'; }).concat(later.filter(function (c) { return c.kind === 'knit'; }));
     var knitSlots = stillActive(g.knits.until) ? Math.min(g.knits.slots || 2, knits.length, capa.perWeek - newSlots) : 0;
-    var pool = capa.items.filter(function (c) { return c.group === 'caps' || (c.group === 'holiday' && stillActive(g.holiday.until)); });
+    var pool = capa.items.filter(function (c) { return c.group === 'caps' || (c.group === 'holiday' && stillActive(g.holiday.until)); })
+      .concat(later.filter(function (c) { return c.kind !== 'knit'; }));
     out = out.concat(rotate(fresh, newSlots, week), rotate(knits, knitSlots, week), rotate(pool, capa.perWeek - newSlots - knitSlots, week));
     return out.map(function (c) {
       var tag = c.group === 'new' ? (ng.tag || 'New') : c.group === 'knits' ? 'Knit' : (c.group === 'holiday' ? 'Holiday' : '');
@@ -248,7 +252,7 @@
     var mixed = [], i = 0, left = pei.items.length;
     while (left > 0) { order.forEach(function (b) { if (by[b][i]) { mixed.push(by[b][i]); left--; } }); i++; }
     return rotate(mixed, n, weekIndex(pei.startWeek)).map(function (p) {
-      return { supplier: 'PEI · ' + p.brand, name: p.name, item: p.styles, desc: p.desc + ' MSRP $' + p.msrp + '.', img: BASE + p.img, url: pei.url };
+      return { supplier: 'PEI · ' + p.brand, name: p.name, item: p.styles, desc: p.desc + ' MSRP $' + p.msrp + '.', img: BASE + p.img, url: pei.url, tag: p['new'] ? 'New for 2027' : '' };
     });
   }
 

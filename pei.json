@@ -5,9 +5,45 @@
   "items": [
     {
       "brand": "Callaway",
+      "styles": "CGM810",
+      "name": "Gingham Chev Printed Polo",
+      "msrp": "71.00",
+      "desc": "Stretch Opti-Dri polo with a subtle gingham chevron print, UPF 50 sun protection and a tonal Callaway TOUR logo on the sleeve.",
+      "img": "img/pei/pei-cgm810.jpg",
+      "new": true
+    },
+    {
+      "brand": "Callaway",
+      "styles": "CGM814 / CGW817",
+      "name": "Lux Touch 1/4-Zip Pullover",
+      "msrp": "94.00",
+      "desc": "Soft heathered mock-neck quarter-zip with UPF 50+ protection and the Callaway signature zipper pull, an easy upgrade gift for clients.",
+      "img": "img/pei/pei-cgm814.jpg",
+      "new": true
+    },
+    {
+      "brand": "Callaway",
+      "styles": "CGM812 / CGW818",
+      "name": "1/4-Zip Midweight",
+      "msrp": "100.00",
+      "desc": "Thermal, anti-pilling textured quarter-zip with front pockets and UPF 50+, warm enough for spring golf and fall events.",
+      "img": "img/pei/pei-cgm812.jpg",
+      "new": true
+    },
+    {
+      "brand": "Callaway",
+      "styles": "CGM813 / CGW820",
+      "name": "Packable Wind Jacket",
+      "msrp": "105.00",
+      "desc": "Wind- and water-resistant full-zip that packs into its own chest pocket, a smart pick for golf outings and travel kits.",
+      "img": "img/pei/pei-cgm813.jpg",
+      "new": true
+    },
+    {
+      "brand": "Callaway",
       "styles": "CGM451 / CGW437",
       "name": "Ventilated Polo",
-      "msrp": "48.00",
+      "msrp": "50.00",
       "desc": "Lightweight ventilated performance polo for warm days, in a wide range of colors.",
       "img": "img/pei/pei-cgm451.jpg"
     },
@@ -47,7 +83,7 @@
       "brand": "Callaway",
       "styles": "CGM670",
       "name": "Long Sleeve Core Performance Polo",
-      "msrp": "60.00",
+      "msrp": "67.00",
       "desc": "Long-sleeve version of the Core Performance Polo for cooler rounds.",
       "img": "img/pei/pei-cgm670.jpg"
     },
@@ -133,14 +169,6 @@
     },
     {
       "brand": "Callaway",
-      "styles": "CGM798 / CGW793",
-      "name": "Diamond Quilted Fleece 1/4-Zip",
-      "msrp": "86.00",
-      "desc": "Diamond-quilted fleece quarter-zip with a Callaway signature zipper.",
-      "img": "img/pei/pei-cgm798.jpg"
-    },
-    {
-      "brand": "Callaway",
       "styles": "CGM803 / CGW812",
       "name": "Baby French Terry 1/4-Zip",
       "msrp": "86.00",
@@ -189,22 +217,6 @@
     },
     {
       "brand": "Callaway",
-      "styles": "CGM790 / CGW789",
-      "name": "1/4-Zip Merino Sweater / Ladies V-Neck Sweater",
-      "msrp": "101.00",
-      "desc": "Merino wool blend sweaters with a rib-knit mock collar on the men's style.",
-      "img": "img/pei/pei-cgm790.jpg"
-    },
-    {
-      "brand": "Callaway",
-      "styles": "CGM788 / CGW787",
-      "name": "Packable Wind Jacket",
-      "msrp": "105.00",
-      "desc": "Packable wind- and water-resistant jacket for travel and events.",
-      "img": "img/pei/pei-cgm788.jpg"
-    },
-    {
-      "brand": "Callaway",
       "styles": "CGM807 / CGW816",
       "name": "Water Repellent Full-Zip Jacket",
       "msrp": "112.00",
@@ -221,35 +233,47 @@
     },
     {
       "brand": "Original Penguin",
+      "styles": "OGM115 / OGW114",
+      "name": "Horizontal Texture Polo",
+      "msrp": "60.00",
+      "desc": "Moisture-wicking polo with a fine horizontal texture and 4-way stretch on the men's style, in five colors.",
+      "img": "img/pei/pei-ogm115.jpg",
+      "new": true
+    },
+    {
+      "brand": "Original Penguin",
+      "styles": "OGM112 / OGW113",
+      "name": "Pete's Color Block Sweater Polo",
+      "msrp": "64.00",
+      "desc": "Heavyweight combed-cotton sweater polo with color-block panels and ribbed trim, a retro look for upscale team and client gifts.",
+      "img": "img/pei/pei-ogm112.jpg",
+      "new": true
+    },
+    {
+      "brand": "Original Penguin",
+      "styles": "OGM111 / OGW107",
+      "name": "Luxe Heritage Earl Polo / Ladies Veronica Polo",
+      "msrp": "76.00",
+      "desc": "Moisture-wicking polos with contrast piping and an embroidered Pete logo, matched men's and women's styles for corporate teams.",
+      "img": "img/pei/pei-ogm111.jpg",
+      "new": true
+    },
+    {
+      "brand": "Original Penguin",
+      "styles": "OGM108",
+      "name": "Pete Tee Time Printed Polo",
+      "msrp": "86.00",
+      "desc": "Men's moisture-wicking polo covered in a tonal golf-themed print, a standout for tournaments and clubhouse retail.",
+      "img": "img/pei/pei-ogm108.jpg",
+      "new": true
+    },
+    {
+      "brand": "Original Penguin",
       "styles": "OGKBA001 / OGKBA002",
       "name": "Oxford Polo",
       "msrp": "67.00",
       "desc": "Moisture-wicking polo with a classic oxford look and the Pete logo.",
       "img": "img/pei/pei-ogkba001.jpg"
-    },
-    {
-      "brand": "Original Penguin",
-      "styles": "OGM0F4 / OGW0B9",
-      "name": "Solid Polo",
-      "msrp": "54.00",
-      "desc": "Stretch double-knit pique polo with a contrast embroidered Pete.",
-      "img": "img/pei/pei-ogm0f4.jpg"
-    },
-    {
-      "brand": "Original Penguin",
-      "styles": "OGKSE002 / OGKSE048",
-      "name": "Technical Earl Polo / Ladies Veronica Polo",
-      "msrp": "76.00",
-      "desc": "Stretch pique polo with signature contrast piping.",
-      "img": "img/pei/pei-ogkse002.jpg"
-    },
-    {
-      "brand": "Original Penguin",
-      "styles": "OGKSC0F0",
-      "name": "All-Over Pete Printed Polo",
-      "msrp": "86.00",
-      "desc": "Printed polo covered in the playful Pete logo.",
-      "img": "img/pei/pei-ogksc0f0.jpg"
     },
     {
       "brand": "Original Penguin",
@@ -285,9 +309,54 @@
     },
     {
       "brand": "PGA TOUR",
+      "styles": "PGM008 / PGW019",
+      "name": "Cooling Textured Polo",
+      "msrp": "50.00",
+      "desc": "Cooling, moisture-wicking textured polo with UV protection and stretch shoulder seams; the women's V-neck carries no logo for easy decoration.",
+      "img": "img/pei/pei-pgm008.jpg",
+      "new": true
+    },
+    {
+      "brand": "PGA TOUR",
+      "styles": "PGM010 / PGW020",
+      "name": "Cooling Stripe Polo",
+      "msrp": "52.00",
+      "desc": "Cooling fine-line feeder stripe polo with stretch and UV protection, built for hot-weather outings and event staff.",
+      "img": "img/pei/pei-pgm010.jpg",
+      "new": true
+    },
+    {
+      "brand": "PGA TOUR",
+      "styles": "PGM011",
+      "name": "Camo Twill Polo",
+      "msrp": "52.00",
+      "desc": "Men's moisture-wicking polo in a soft heathered camo twill pattern, a natural fit for outdoor and sporting brands.",
+      "img": "img/pei/pei-pgm011.jpg",
+      "new": true
+    },
+    {
+      "brand": "PGA TOUR",
+      "styles": "PGM014 / PGW018",
+      "name": "Cooling 1/4-Zip",
+      "msrp": "60.00",
+      "desc": "Lightweight cooling nylon quarter-zip with UV protection and a mock neck, a layer that works from spring golf to summer evenings.",
+      "img": "img/pei/pei-pgm014.jpg",
+      "new": true
+    },
+    {
+      "brand": "PGA TOUR",
+      "styles": "PGM013 / PGW017",
+      "name": "Space Dye Heather 1/4-Zip",
+      "msrp": "60.00",
+      "desc": "Brushed-back space-dye quarter-zip with a mock neck, a comfortable value layer for teams and employee programs.",
+      "img": "img/pei/pei-pgm013.jpg",
+      "new": true
+    },
+    {
+      "brand": "PGA TOUR",
       "styles": "PGM001 / PGW004",
       "name": "Airflux® Polo",
-      "msrp": "43.00",
+      "msrp": "40.00",
       "desc": "Breathable Airflux® performance polo at a great price point.",
       "img": "img/pei/pei-pgm001.jpg"
     },
@@ -295,23 +364,15 @@
       "brand": "PGA TOUR",
       "styles": "PGM002 / PGW007",
       "name": "Jaspe Airflux® Polo",
-      "msrp": "50.00",
+      "msrp": "44.00",
       "desc": "Heathered jaspe version of the Airflux® polo, with a new women's style.",
       "img": "img/pei/pei-pgm002.jpg"
     },
     {
       "brand": "PGA TOUR",
-      "styles": "PGM003",
-      "name": "Heather Feeder Stripe Polo",
-      "msrp": "50.00",
-      "desc": "Heathered feeder-stripe polo with moisture wicking.",
-      "img": "img/pei/pei-pgm003.jpg"
-    },
-    {
-      "brand": "PGA TOUR",
       "styles": "PGM006 / PGW005",
       "name": "Feeder Stripe Mock Neck",
-      "msrp": "64.00",
+      "msrp": "60.00",
       "desc": "New feeder-stripe quarter-zip mock neck with UV protection.",
       "img": "img/pei/pei-pgm006.jpg"
     }
